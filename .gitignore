@@ -1,0 +1,8 @@
+.env
+token.pickle
+client_secrets.json
+output/
+clips/
+__pycache__/
+*.pyc
+.DS_Store
